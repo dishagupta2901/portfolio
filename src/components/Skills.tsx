@@ -27,6 +27,14 @@ export default function Skills() {
               <span className="pill">{c.issuer}</span>
               <h3>{c.title}</h3>
               <p className="muted small">{c.kind} · {c.date}</p>
+              <p className="cert-links small">
+                <a href={import.meta.env.BASE_URL + c.file} target="_blank" rel="noopener noreferrer">
+                  View PDF<span className="sr-only"> of {c.title} (opens in a new tab)</span>
+                </a>
+                <a href={import.meta.env.BASE_URL + c.file} download>
+                  Download<span className="sr-only"> {c.title} certificate</span>
+                </a>
+              </p>
             </li>
           ))}
         </ul>

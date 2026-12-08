@@ -250,9 +250,9 @@ export const outcomes = [
 ]
 
 export const certifications = [
-  { title: 'Transform Ideas into Action with Copilot Chat', issuer: 'Microsoft Learn', kind: 'Course', date: 'Feb 2026' },
-  { title: 'Get started with Microsoft 365 Copilot Chat', issuer: 'Microsoft Learn', kind: 'Module', date: 'Feb 2026' },
-  { title: 'Work smarter with Microsoft 365 Copilot Chat', issuer: 'Microsoft Learn', kind: 'Module', date: 'Feb 2026' },
-  { title: 'Write effective prompts to achieve optimal results', issuer: 'Microsoft Learn', kind: 'Module', date: 'Feb 2026' },
-  { title: 'Fundamentals of Optics', issuer: 'Leonardo', kind: 'Certificate of completion', date: 'Mar 2026' },
+  { title: 'Transform Ideas into Action with Copilot Chat', issuer: 'Microsoft Learn', kind: 'Course', date: 'Feb 2026', file: 'certificates/copilot-chat-transform-ideas.pdf' },
+  { title: 'Get started with Microsoft 365 Copilot Chat', issuer: 'Microsoft Learn', kind: 'Module', date: 'Feb 2026', file: 'certificates/m365-copilot-chat-get-started.pdf' },
+  { title: 'Work smarter with Microsoft 365 Copilot Chat', issuer: 'Microsoft Learn', kind: 'Module', date: 'Feb 2026', file: 'certificates/m365-copilot-chat-work-smarter.pdf' },
+  { title: 'Write effective prompts to achieve optimal results', issuer: 'Microsoft Learn', kind: 'Module', date: 'Feb 2026', file: 'certificates/write-effective-prompts.pdf' },
+  { title: 'Fundamentals of Optics', issuer: 'Leonardo', kind: 'Certificate of completion', date: 'Mar 2026', file: 'certificates/fundamentals-of-optics.pdf' },
 ]
