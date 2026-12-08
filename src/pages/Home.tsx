@@ -8,7 +8,7 @@ const cards = [
   { to: '/projects/agentic-ai', tag: 'Simulator', title: 'Agentic repository intelligence', text: 'Describe a bug and watch an MCP agent find the spot using docs instead of reading the whole repo.' },
   { to: '/experience', tag: '7+ years', title: 'Experience', text: 'Banking, retail and enterprise platforms across Essilor, Capgemini and TCS.' },
   { to: '/about', tag: 'Profile', title: 'About me', text: 'Who I am, how I work and where I’m heading as a UI architect.' },
-  { to: '/skills', tag: 'Toolbox', title: 'Skills', text: 'Frontend, architecture, agentic AI and delivery practices.' },
+  { to: '/skills', tag: 'Toolbox', title: 'Skills', text: 'Frontend, architecture, agentic AI and delivery practices, plus certifications.' },
   { to: '/contact', tag: 'Open to remote', title: 'Contact', text: 'Email, LinkedIn and GitHub.' },
 ]
 

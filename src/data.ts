@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Disha Gupta',
-  title: 'Senior Frontend Engineer · UI Architect',
+  title: 'Senior Software Engineer · Agentic AI & UI Architecture',
   location: 'Bengaluru, India · Open to remote roles',
   email: 'dishagupta2901@gmail.com',
   linkedin: 'https://www.linkedin.com/in/imdishagupta',
@@ -247,4 +247,12 @@ export const outcomes = [
   { prefix: '', value: 20, suffix: '%', title: 'Faster load times', text: 'Delivered alongside the reusable component work, reported by the team.', tag: 'Performance' },
   { prefix: '', value: 10, suffix: '+', title: 'Dynamic workflow buckets', text: 'A greenfield React 18 + TypeScript ticket portal for a bank, kept fast with virtualised rendering and lazy loading.', tag: 'Greenfield' },
   { prefix: '', value: 4, suffix: '', title: 'Engineers mentored as UI lead', text: 'Led frontend delivery, owned maintenance and enhancements, and ran code reviews.', tag: 'Leadership' },
+]
+
+export const certifications = [
+  { title: 'Transform Ideas into Action with Copilot Chat', issuer: 'Microsoft Learn', kind: 'Course', date: 'Feb 2026' },
+  { title: 'Get started with Microsoft 365 Copilot Chat', issuer: 'Microsoft Learn', kind: 'Module', date: 'Feb 2026' },
+  { title: 'Work smarter with Microsoft 365 Copilot Chat', issuer: 'Microsoft Learn', kind: 'Module', date: 'Feb 2026' },
+  { title: 'Write effective prompts to achieve optimal results', issuer: 'Microsoft Learn', kind: 'Module', date: 'Feb 2026' },
+  { title: 'Fundamentals of Optics', issuer: 'Leonardo', kind: 'Certificate of completion', date: 'Mar 2026' },
 ]
