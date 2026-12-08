@@ -264,3 +264,4 @@ h4{margin:0 0 8px;font-size:15px}
 .banner h2{margin:0 0 8px}.banner .mandala{max-width:200px}.banner .btn{margin-top:8px}
 @media (max-width:860px){.calm-hero,.banner{grid-template-columns:1fr}.mandala{max-width:260px}}
 @media (prefers-reduced-motion:reduce){.m-ring,.m-core{animation:none!important}}
+.built-with{margin:4px 0 20px}

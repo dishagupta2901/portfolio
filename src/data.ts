@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Disha Gupta',
-  title: 'Senior Frontend Engineer · UI Architect',
+  title: 'Senior Software Engineer · Agentic AI & UI Architecture',
   location: 'Bengaluru, India · Open to remote roles',
   email: 'dishagupta2901@gmail.com',
   linkedin: 'https://www.linkedin.com/in/imdishagupta',

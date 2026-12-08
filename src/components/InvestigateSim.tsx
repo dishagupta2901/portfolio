@@ -118,7 +118,8 @@ export default function InvestigateSim() {
       )}
       <p className="small muted note">
         Simulated on a fictional demo repository. Token counts are modeled from mock file sizes, so treat them as illustrative.
-        My measured result on a real legacy codebase was an estimated ~50% faster investigation.
+        On the real legacy codebase, AI-assisted tickets tracked in Azure Boards typically finished 50–60% below their original
+        estimates (e.g. ~8 hours against a 20-hour estimate). This compares against estimates, not a controlled experiment.
       </p>
     </div>
   )

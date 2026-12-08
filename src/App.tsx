@@ -26,7 +26,10 @@ function NotFound() {
 
 export default function App() {
   return (
-    <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
+    <BrowserRouter
+      basename={import.meta.env.BASE_URL.replace(/\/$/, '')}
+      future={{ v7_startTransition: true, v7_relativeSplatPath: true }}
+    >
       <Suspense fallback={<p className="section muted" role="status">Loading…</p>}>
         <Routes>
           <Route element={<Layout />}>

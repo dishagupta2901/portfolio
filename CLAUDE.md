@@ -55,7 +55,7 @@ Routes: `/`, `/about`, `/projects`, `/projects/architecture`, `/projects/agentic
 - **No phone number** anywhere in the site or repo. Contact is email, LinkedIn and GitHub only. No résumé PDF download (it contains the phone number).
 - **Don't foreground ASP.NET on the home page.** It is not her strongest skill; the Architecture project page may use it, the home page should say "legacy host".
 - **Experience years:** the résumé says "7+ years"; do not claim 10+.
-- **No fabricated metrics.** Résumé numbers only: 3 AngularJS apps, ~50% faster investigation (an *estimate*, always label it), 60% reusability, 20% faster loads, 10+ workflow buckets, 4 engineers mentored. Simulator token counts are modeled and must stay labelled "simulated".
+- **No fabricated metrics.** Résumé numbers only: 3 AngularJS apps, ~50% faster investigation (an *estimate*, always label it), AI-assisted Azure Boards tickets finishing 50–60% below estimates (e.g. ~8h vs 20h; always say it is against estimates, not a controlled experiment), 60% reusability, 20% faster loads, 10+ workflow buckets, 4 engineers mentored. Simulator token counts are modeled and must stay labelled "simulated".
 - The MCP simulator runs on a **fictional demo repository**; file paths there are invented.
 
 ## Parked work

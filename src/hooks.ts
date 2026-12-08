@@ -5,7 +5,7 @@ export const prefersReducedMotion = () =>
 
 export function usePageTitle(title: string) {
   useEffect(() => {
-    document.title = title ? `${title} · Disha Gupta` : 'Disha Gupta — Senior Frontend Engineer & UI Architect'
+    document.title = title ? `${title} · Disha Gupta` : 'Disha Gupta — Senior Software Engineer · Agentic AI & UI Architecture'
   }, [title])
 }
 
