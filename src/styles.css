@@ -265,3 +265,4 @@ h4{margin:0 0 8px;font-size:15px}
 @media (max-width:860px){.calm-hero,.banner{grid-template-columns:1fr}.mandala{max-width:260px}}
 @media (prefers-reduced-motion:reduce){.m-ring,.m-core{animation:none!important}}
 .built-with{margin:4px 0 20px}
+.certs{list-style:none;padding:0;margin:0}
